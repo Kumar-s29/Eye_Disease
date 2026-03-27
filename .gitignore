@@ -1,0 +1,45 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python build artifacts
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Backend temp/data artifacts
+*.log
+*.tmp
+*.zip
+*.rar
+
+# Node / frontend
+node_modules/
+Web-app/node_modules/
+Web-app/dist/
+Web-app/.vite/
+
+# Optional local datasets
+Dataset_Anemia/
+Dataset_Jaundice/
+

@@ -1,0 +1,22 @@
+<svg width="512" height="320" viewBox="0 0 512 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="512" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CBD5E1"/>
+      <stop offset="1" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="320" rx="28" fill="url(#bg3)"/>
+  <g opacity="0.5" filter="url(#blur)">
+    <ellipse cx="262" cy="164" rx="220" ry="106" fill="#E2E8F0"/>
+    <circle cx="252" cy="162" r="68" fill="#334155"/>
+    <circle cx="252" cy="162" r="28" fill="#0F172A"/>
+  </g>
+  <line x1="30" y1="280" x2="482" y2="44" stroke="#EF4444" stroke-width="14"/>
+  <line x1="482" y1="280" x2="30" y2="44" stroke="#EF4444" stroke-width="14"/>
+  <text x="24" y="40" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#7F1D1D">Avoid: Blur, Shadows, Partial Eye</text>
+  <defs>
+    <filter id="blur" x="28" y="44" width="468" height="240" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+</svg>

@@ -1,0 +1,16 @@
+[project]
+name = "eye"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.116.1",
+    "numpy<2",
+    "pillow>=12.1.1",
+    "python-multipart>=0.0.20",
+    "streamlit>=1.55.0",
+    "tensorflow>=2.18.1",
+    "ultralytics>=8.4.24",
+    "uvicorn>=0.35.0",
+]
